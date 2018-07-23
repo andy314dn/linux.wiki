@@ -39,5 +39,7 @@ Usage:
     # ovs-vsctl show
 
 
-    # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255 route add defaut gw 192.168.147.1 #green
-    # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255 route add defaut gw 192.168.147.1 #blue
+    # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255
+    # route add defaut gw 192.168.147.1 #green
+    # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255
+    # route add defaut gw 192.168.147.1 #blue
