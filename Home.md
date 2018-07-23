@@ -21,9 +21,9 @@ Usage:
     # kvm /opt/vm/green.img  -vnc :2  -device virtio-net-pci,netdev=net0,mac='da:b3:e4:a7:34:29'  -netdev tap,id=net0,ifname=vport_green,script=no,downscript=no  -name greenvm  -daemonize
     # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
 
-    # ovs-vsctl add-br ofc-bridge  
+    # ovs-vsctl add-br ofc-bridge
 
-    # ifconfig ofc-bridge up  
+    # ifconfig ofc-bridge up
     # ip addr add 192.168.147.1/24 broadcase 192.168.147.255 dev ofc-bridge
 
     # ifconfig ofc-bridge
