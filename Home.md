@@ -8,7 +8,7 @@ Install **kvm**:
 
 From this page <https://docs.openstack.org/image-guide/obtain-images.html>, download CirrOS:  
     `$ wget http://download.cirros-cloud.net/0.4.0/cirros-0.4.0-x86_64-disk.img  
-    ## user: cirros (comment)
+    ## user: cirros (comment)  
     ## pass: gocubsgo`
 
 Usage:  
