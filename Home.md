@@ -5,3 +5,6 @@ Install **uml-utilities**:
 
 Install **kvm**:  
 `$ sudo apt-get install qemu-kvm libvirt-bin virtinst bridge-utils cpu-checker`
+
+From this page <https://docs.openstack.org/image-guide/obtain-images.html>, download CirrOS:  
+`$ wget http://download.cirros-cloud.net/0.4.0/cirros-0.4.0-x86_64-disk.img`
