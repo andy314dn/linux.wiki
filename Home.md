@@ -19,6 +19,6 @@ Usage:
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img
     # kvm /opt/vm/green.img  -vnc :2  -device virtio-net-pci,netdev=net0,mac='da:b3:e4:a7:34:29'  -netdev tap,id=net0,ifname=vport_green,script=no,downscript=no  -name greenvm  -daemonize
-    # kvm /opt/vm/blue.img   -vnc :2  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
+    # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
 
 TODO
