@@ -15,5 +15,8 @@ From this page <https://docs.openstack.org/image-guide/obtain-images.html>, down
 Usage:  
     
     # export PATH=$PATH:/usr/share/openvswitch/scripts #(command)  
+    mkdir /opt/vm/
+    cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img
+    cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img
 
 TODO
