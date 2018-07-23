@@ -24,9 +24,6 @@ Usage:
     # ovs-vsctl add-br ofc-bridge
 
     # ifconfig ofc-bridge up
-    # ip addr add 192.168.147.1/24 broadcase 192.168.147.255 dev ofc-bridge
-
-    # ifconfig ofc-bridge
     # ip addr add 192.168.147.1/24 broadcast 192.168.147.255 dev ofc-bridge
     # ifconfig ofc-bridge
 
