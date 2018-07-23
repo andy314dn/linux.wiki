@@ -16,12 +16,11 @@ Usage:
     
     # export PATH=$PATH:/usr/share/openvswitch/scripts #(command)  
 
-
+    ## execute once
     # mkdir /opt/vm/
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img
-    # kvm /opt/vm/green.img  -vnc :2  -device virtio-net-pci,netdev=net0,mac='da:b3:e4:a7:34:29'  -netdev tap,id=net0,ifname=vport_green,script=no,downscript=no  -name greenvm  -daemonize
-    # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
+
 
     # ovs-vsctl add-br ofc-bridge
 
@@ -40,10 +39,16 @@ Usage:
     # ifconfig
     # ovs-vsctl show
 
+    # kvm /opt/vm/green.img  -vnc :2  -device virtio-net-pci,netdev=net0,mac='da:b3:e4:a7:34:29'  -netdev tap,id=net0,ifname=vport_green,script=no,downscript=no  -name greenvm  -daemonize
+    # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
 
     # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255
     # route add defaut gw 192.168.147.1 #green
     # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255
     # route add defaut gw 192.168.147.1 #blue
+
+    # ovs-appctl fdb/show ofc-bridge
+    # ovs-ofctl dump-flows ofc-bridge
+    # ovs-dpctl show
 
 <https://networkengineering.stackexchange.com/questions/20591/how-can-i-route-traffic-between-an-ovs-port-and-a-physical-interface-on-a-linux>
