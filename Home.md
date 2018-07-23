@@ -16,7 +16,7 @@ Usage:
     
     # export PATH=$PATH:/usr/share/openvswitch/scripts #(command)  
 
-<https://networkengineering.stackexchange.com/questions/20591/how-can-i-route-traffic-between-an-ovs-port-and-a-physical-interface-on-a-linux>
+
     # mkdir /opt/vm/
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img
@@ -45,3 +45,5 @@ Usage:
     # route add defaut gw 192.168.147.1 #green
     # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255
     # route add defaut gw 192.168.147.1 #blue
+
+<https://networkengineering.stackexchange.com/questions/20591/how-can-i-route-traffic-between-an-ovs-port-and-a-physical-interface-on-a-linux>
