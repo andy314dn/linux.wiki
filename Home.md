@@ -11,5 +11,5 @@ From this page <https://docs.openstack.org/image-guide/obtain-images.html>, down
 `## user: cirros (comment)`  
 `## pass: gocubsgo`  
 
-Usage:
+Usage:  
 `# export PATH=$PATH:/usr/share/openvswitch/scripts #(command)`
