@@ -27,3 +27,20 @@ Usage:
     # ip addr add 192.168.147.1/24 broadcase 192.168.147.255 dev ofc-bridge
 
     # ifconfig ofc-bridge
+    # ip addr add 192.168.147.1/24 broadcast 192.168.147.255 dev ofc-bridge
+    # ifconfig ofc-bridge
+
+    # ip tuntap add mode tap vport_blue
+    # ip tuntap add mode tap vport_green
+
+    # ifconfig vport_green up
+    # ifconfig vport_blue up
+
+    # ovs-vsctl add-port ofc-bridge vport_blue
+    # ovs-vsctl add-port ofc-bridge vport_green
+    # ifconfig
+    # ovs-vsctl show
+
+
+    # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255 route add defaut gw 192.168.147.1 #green
+    # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255 route add defaut gw 192.168.147.1 #blue
