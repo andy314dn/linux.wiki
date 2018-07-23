@@ -1,4 +1,4 @@
 Welcome to the linux wiki!
 
-Install **uml-utilities**:
+Install **uml-utilities**:  
 `$ apt-get install uml-utilities`
