@@ -31,5 +31,6 @@ edit /etc/cloud/cloud.cfg:
 open /etc/shadow, remove '!' after 'ubuntu:'  
 now, you can log in into the image using **Virtual Machine Manager** with user: ubuntu  
 
-install netperf:
-`sudo apt-get install -y netperf`
+install netperf:  
+`sudo apt-get install -y netperf`  
+
