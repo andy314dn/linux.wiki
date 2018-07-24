@@ -1,0 +1,7 @@
+example file: 
++ ubuntu-16.04-server-cloudimg-amd64-disk1.img
++ xenial-server-cloudimg-amd64-disk1.img
+
+install guestfish:  
+`sudo apt-get install libguestfs-tools`
+
