@@ -39,6 +39,7 @@ Usage:
 
     # ip tuntap add mode tap vport_green
     # ip tuntap add mode tap vport_blue
+    # ip tuntap add mode tap vport_red
 
     # ifconfig vport_green up
     # ifconfig vport_blue up
