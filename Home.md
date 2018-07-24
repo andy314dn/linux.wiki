@@ -43,9 +43,11 @@ Usage:
 
     # ifconfig vport_green up
     # ifconfig vport_blue up
+    # ifconfig vport_red up
 
     # ovs-vsctl add-port ofc-bridge vport_green
     # ovs-vsctl add-port ofc-bridge vport_blue
+    # ovs-vsctl add-port ofc-bridge vport_red
     # ifconfig
     # ovs-vsctl show
 
