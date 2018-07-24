@@ -18,8 +18,9 @@ Usage:
 
     ## execute once
     # mkdir /opt/vm/
-    # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img
-    # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img
+    # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/green.img         # (id = 2) green
+    # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img          # (id = 3) blue
+    # cp ubuntu-16.04-server-cloudimg-amd64-disk1.img /opt/vm/red.img  # (id = 4) red
 
 
     # ovs-vsctl add-br ofc-bridge
@@ -28,19 +29,20 @@ Usage:
     # ip addr add 192.168.147.1/24 broadcast 192.168.147.255 dev ofc-bridge
     # ifconfig ofc-bridge
 
-    # ip tuntap add mode tap vport_blue
     # ip tuntap add mode tap vport_green
+    # ip tuntap add mode tap vport_blue
 
     # ifconfig vport_green up
     # ifconfig vport_blue up
 
-    # ovs-vsctl add-port ofc-bridge vport_blue
     # ovs-vsctl add-port ofc-bridge vport_green
+    # ovs-vsctl add-port ofc-bridge vport_blue
     # ifconfig
     # ovs-vsctl show
 
     # kvm /opt/vm/green.img  -vnc :2  -device virtio-net-pci,netdev=net0,mac='da:b3:e4:a7:34:29'  -netdev tap,id=net0,ifname=vport_green,script=no,downscript=no  -name greenvm  -daemonize
     # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
+    # kvm /opt/vm/red.img    -vnc :4  -device virtio-net-pci,netdev=net0,mac='e6:22:56:52:5d:27'  -netdev tap,id=net0,ifname=vport_red,script=no,downscript=no   -name redvm   -daemonize
 
     # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255
     # route add defaut gw 192.168.147.1 #green
