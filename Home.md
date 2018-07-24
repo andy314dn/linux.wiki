@@ -12,6 +12,10 @@ From this page <https://docs.openstack.org/image-guide/obtain-images.html>, down
     ## user: cirros (comment)  
     ## pass: gocubsgo
 
+Download Ubuntu cloud image (since we can install **netperf** in this image):  
+    
+    $ wget https://cloud-images.ubuntu.com/releases/16.04/release-20180703/ubuntu-16.04-server-cloudimg-amd64-disk1.img
+
 Usage:  
     
     # export PATH=$PATH:/usr/share/openvswitch/scripts #(command)  
@@ -22,6 +26,10 @@ Usage:
     # cp vm_ovs/cirros-0.4.0-x86_64-disk.img /opt/vm/blue.img          # (id = 3) blue
     # cp ubuntu-16.04-server-cloudimg-amd64-disk1.img /opt/vm/red.img  # (id = 4) red
 
+    ## in case of Ubuntu cloud image
+    # cp ubuntu-16.04-server-cloudimg-amd64-disk1.img /opt/vm/green.img
+    # cp ubuntu-16.04-server-cloudimg-amd64-disk1.img /opt/vm/blue.img
+    # cp ubuntu-16.04-server-cloudimg-amd64-disk1.img /opt/vm/red.img
 
     # ovs-vsctl add-br ofc-bridge
 
