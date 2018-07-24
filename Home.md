@@ -72,3 +72,18 @@ Usage:
     # ovs-dpctl show
 
 <https://networkengineering.stackexchange.com/questions/20591/how-can-i-route-traffic-between-an-ovs-port-and-a-physical-interface-on-a-linux>
+
+Rate limit VM1 to 1Mbps:
+
+    $ ovs-vsctl set interface vport_green ingress_policing_rate=1000
+    $ ovs-vsctl set interface vport_green ingress_policing_burst=100
+
+Rate limit VM2 to 10Mbps:
+
+    $ ovs-vsctl set interface vport_blue ingress_policing_rate=10000
+    $ ovs-vsctl set interface vport_blue ingress_policing_burst=1000
+
+Rate limit VM3 to 100Mbps:
+
+    $ ovs-vsctl set interface vport_red ingress_policing_rate=100000
+    $ ovs-vsctl set interface vport_red ingress_policing_burst=10000
