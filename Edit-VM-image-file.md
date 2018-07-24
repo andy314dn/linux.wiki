@@ -6,5 +6,5 @@ install guestfish:
 `sudo apt-get install libguestfs-tools`
 
 edit image file:  
-`guestfish --rw -a ubuntu-16.04-server-cloudimg-amd64-disk1.img`
+`sudo guestfish --rw -a ubuntu-16.04-server-cloudimg-amd64-disk1.img`
 
