@@ -52,6 +52,11 @@ Usage:
     # kvm /opt/vm/blue.img   -vnc :3  -device virtio-net-pci,netdev=net0,mac='86:1a:6c:30:34:28'  -netdev tap,id=net0,ifname=vport_blue,script=no,downscript=no   -name bluevm   -daemonize
     # kvm /opt/vm/red.img    -vnc :4  -device virtio-net-pci,netdev=net0,mac='e6:22:56:52:5d:27'  -netdev tap,id=net0,ifname=vport_red,script=no,downscript=no   -name redvm   -daemonize
 
+    ## access the console for VMs
+    # vinagre :2 [greenvm]
+    # vinagre :3 [bluevm]
+    # vinagre :4 [redvm]
+
     # ifconfig eth0 192.168.147.2 netmask 255.255.255.0 broadcast 192.168.147.255
     # route add defaut gw 192.168.147.1 #green
     # ifconfig eth0 192.168.147.3 netmask 255.255.255.0 broadcast 192.168.147.255
