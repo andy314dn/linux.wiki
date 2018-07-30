@@ -91,3 +91,17 @@ Rate limit VM3 to 100Mbps:
 Start ONOS:
 
     $ /opt/onos/bin/onos-service start
+
+Default location for log file:
+```
+## OVS:   
+/var/log/openvswitch/ovs-vswitchd.log  
+## ONOS:
+/opt/onos/karaf/data/log/karaf.log
+## view the ONOS log in the ONOS/karaf console
+onos> log:display  
+## show the last exception in the log
+onos> log:exception-display
+## show any errors in the log
+onos> log:display | grep ERROR
+```
