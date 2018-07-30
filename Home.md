@@ -87,3 +87,7 @@ Rate limit VM3 to 100Mbps:
 
     $ ovs-vsctl set interface vport_red ingress_policing_rate=100000
     $ ovs-vsctl set interface vport_red ingress_policing_burst=10000
+
+Start ONOS:
+
+    $ /opt/onos/bin/onos-service start
