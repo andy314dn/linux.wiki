@@ -113,3 +113,10 @@ onos> log:exception-display
 ## show any errors in the log
 onos> log:display | grep ERROR
 ```
+
+Physical Ports vs. Logical Interfaces:  
+<https://wiki.onosproject.org/display/ONOS/Interfaces+configuration>
+
+Network Topology terminology (device, port, host, link, edgelink, path, topology):  
+<https://wiki.onosproject.org/display/ONOS/Representing+Networks>
+
