@@ -38,8 +38,16 @@ Generate fully compatible ONOS project (run the following command outside $ONOS_
     [INFO] Final Memory: 14M/245M
     [INFO] ------------------------------------------------------------------------
 
-   $ cd foo-app
-   $ vi pom.xml
+    $ cd foo-app
+    $ vi pom.xml
+
+    ...    
+    <properties>
+        <onos.version>1.2.0-SNAPSHOT</onos.version>
+        <onos.app.name>org.foo.app</onos.app.name>
+        <onos.app.origin>Foo, Inc.</onos.app.origin>
+    </properties> 
+    ...
 
 Build & install the project:  
 
